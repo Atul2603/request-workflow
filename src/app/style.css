@@ -1,0 +1,141 @@
+/* style.css */
+
+/* Root container */
+.container {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 1rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f9f9f9;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Heading */
+h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 1.5rem;
+}
+
+/* Form */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  margin-bottom: 2rem;
+}
+
+.form input,
+.form textarea {
+  padding: 0.8rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  transition: border-color 0.3s;
+}
+
+.form input:focus,
+.form textarea:focus {
+  border-color: #0070f3;
+  outline: none;
+}
+
+.form button {
+  padding: 0.8rem;
+  border: none;
+  border-radius: 8px;
+  background-color: #0070f3;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.form button:hover {
+  background-color: #005bb5;
+  transform: scale(1.02);
+}
+
+/* Card container */
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1rem;
+}
+
+/* Card styling */
+.card {
+  background-color: white;
+  padding: 1rem;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+}
+
+.card h3 {
+  margin: 0 0 0.5rem 0;
+  color: #0070f3;
+}
+
+.card p {
+  margin: 0.3rem 0 0.8rem 0;
+  color: #555;
+}
+
+/* Status badges */
+.status {
+  display: inline-block;
+  padding: 0.25rem 0.6rem;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: white;
+}
+
+.status.draft { background-color: #888; }
+.status.submitted { background-color: #f0ad4e; }
+.status.approved { background-color: #28a745; }
+.status.rejected { background-color: #dc3545; }
+.status.cancelled { background-color: #6c757d; }
+
+/* Action buttons */
+.actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.actions button {
+  flex: 1;
+  padding: 0.5rem;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.actions button:hover {
+  transform: scale(1.05);
+}
+
+.actions button:nth-child(1) { background-color: #0070f3; color: white; }
+.actions button:nth-child(2) { background-color: #dc3545; color: white; }
+.actions button:nth-child(3) { background-color: #28a745; color: white; }
+.actions button:nth-child(4) { background-color: #ffc107; color: #212529; }
+
+/* Responsive tweaks */
+@media (max-width: 500px) {
+  .form input, .form textarea, .form button {
+    font-size: 0.9rem;
+  }
+  .card-container {
+    grid-template-columns: 1fr;
+  }
+}
